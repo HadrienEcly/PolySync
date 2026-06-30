@@ -1,0 +1,10 @@
+{
+    "name": "Hadri1clement.Polysync.Editor",
+    "references": [
+      "Hadri1clement.Polysync"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": []
+}

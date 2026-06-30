@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 31e4057fefde20a4ea3374addbf454d8, type: 3}
+  m_Name: Jessica_-_Playful,_Bright,_Warm_cgSgspJ2msm6clMCkdW9
+  m_EditorClassIdentifier: Assembly-CSharp::ELVoiceEntry
+  voiceName: Jessica - Playful, Bright, Warm
+  voiceId: cgSgspJ2msm6clMCkdW9
+  language: 0
+  category: premade
+  previewUrl: https://storage.googleapis.com/eleven-public-prod/premade/voices/cgSgspJ2msm6clMCkdW9/56a97bf8-b69b-448f-846c-c3a11683d45a.mp3

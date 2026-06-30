@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 31e4057fefde20a4ea3374addbf454d8, type: 3}
+  m_Name: George_-_Warm,_Captivating_Storyteller_JBFqnCBsd6RMkjVDRZzb
+  m_EditorClassIdentifier: Assembly-CSharp::ELVoiceEntry
+  voiceName: George - Warm, Captivating Storyteller
+  voiceId: JBFqnCBsd6RMkjVDRZzb
+  language: 0
+  category: premade
+  previewUrl: https://api.us.elevenlabs.io/v1/voices/JBFqnCBsd6RMkjVDRZzb/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJwcmVtYWRlIiwiZmlsZW5hbWUiOiJlNjIwNmQxYS0wNzIxLTQ3ODctYWFmYi0wNmE2ZTcwNWNhYzUubXAzIiwidGltZXN0YW1wIjoxNzgxNzc2ODAwMDAwMDAwfQ%3D%3D

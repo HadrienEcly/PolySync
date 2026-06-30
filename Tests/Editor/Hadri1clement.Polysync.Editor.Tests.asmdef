@@ -1,0 +1,14 @@
+{
+    "name": "Hadri1clement.Polysync.Editor.Tests",
+    "references": [
+        "Hadri1clement.Polysync.Editor",
+        "Hadri1clement.Polysync"
+    ],
+    "optionalUnityReferences": [
+        "TestAssemblies"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": []
+}

@@ -1,0 +1,6 @@
+{
+    "name": "Hadri1clement.Polysync",
+    "references": ["Unity.TextMeshPro"],
+    "includePlatforms": [],
+    "excludePlatforms": []
+}

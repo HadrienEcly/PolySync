@@ -1,0 +1,11 @@
+{
+    "name": "Hadri1clement.Polysync.Tests",
+    "references": [
+        "Hadri1clement.Polysync"
+    ],
+    "optionalUnityReferences": [
+        "TestAssemblies"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": []
+}

@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 31e4057fefde20a4ea3374addbf454d8, type: 3}
+  m_Name: Matilda_-_Knowledgable,_Professional_XrExE9yKIg1WjnnlVkGX
+  m_EditorClassIdentifier: Assembly-CSharp::ELVoiceEntry
+  voiceName: Matilda - Knowledgable, Professional
+  voiceId: XrExE9yKIg1WjnnlVkGX
+  language: 0
+  category: premade
+  previewUrl: https://storage.googleapis.com/eleven-public-prod/premade/voices/XrExE9yKIg1WjnnlVkGX/b930e18d-6b4d-466e-bab2-0ae97c6d8535.mp3

@@ -1,0 +1,501 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9ea01b98f7c3d404db4685bb6c7e6450, type: 3}
+  m_Name: WrapFaceform
+  m_EditorClassIdentifier: Assembly-CSharp::VisemeProfile
+  poses:
+  - poseName: MBP
+    shapes:
+    - targetMeshName: Basemesh
+      shapeName: LipsPressed
+      weight: 0.252
+    - targetMeshName: Basemesh
+      shapeName: MouthClosed
+      weight: 1
+    transforms: []
+  - poseName: tpose
+    shapes: []
+    transforms: []
+  - poseName: H
+    shapes:
+    - targetMeshName: Basemesh
+      shapeName: MouthOpenSlightly
+      weight: 1
+    transforms:
+    - transformName: bottomRow_bone
+      positionOffset: {x: -0.00000017155317, y: 0.0033426918, z: 0.0015773848}
+      rotationOffset: {x: 9.341436, y: 1.1876539e-13, z: 0}
+      weight: 1
+    - transformName: Tongue_base
+      positionOffset: {x: -0.0000007378825, y: 0.00000015413389, z: -0.0000035073608}
+      rotationOffset: {x: 16.28354, y: 0.0000033980814, z: 0}
+      weight: 1
+    - transformName: tongue
+      positionOffset: {x: 0, y: -0.52999973, z: -0.6199999}
+      rotationOffset: {x: 15.849085, y: 0, z: 7.550846e-14}
+      weight: 1
+  - poseName: SIL
+    shapes:
+    - targetMeshName: Basemesh
+      shapeName: MouthOpenSlightly
+      weight: 0.262
+    transforms:
+    - transformName: bottomRow_bone
+      positionOffset: {x: 0, y: 0.006795398, z: 0.0027900413}
+      rotationOffset: {x: 7.062149, y: 0.0000030043486, z: 0}
+      weight: 1
+    - transformName: Tongue_base
+      positionOffset: {x: -0.00000019869766, y: -0.000000052852556, z: -0.0000008586794}
+      rotationOffset: {x: 8.078127, y: 0, z: 0}
+      weight: 1
+  - poseName: A_OPEN
+    shapes:
+    - targetMeshName: Basemesh
+      shapeName: MouthOpen
+      weight: 0.25100002
+    - targetMeshName: Basemesh
+      shapeName: MouthOpenSlightly
+      weight: 0.608
+    - targetMeshName: Basemesh
+      shapeName: Smile
+      weight: 0.19399999
+    transforms:
+    - transformName: bottomRow_bone
+      positionOffset: {x: 0, y: 0.0159, z: 0.017899998}
+      rotationOffset: {x: 25.319168, y: 9.148225e-14, z: 0.00000038279046}
+      weight: 1
+    - transformName: Tongue_base
+      positionOffset: {x: -0.00000012266707, y: 0.0000002682209, z: -0.000004708767}
+      rotationOffset: {x: 9.310108, y: 0, z: -0.000030517578}
+      weight: 1
+  - poseName: E_WIDE
+    shapes:
+    - targetMeshName: Basemesh
+      shapeName: MouthOpen
+      weight: 0.083000004
+    - targetMeshName: Basemesh
+      shapeName: MouthOpenSlightly
+      weight: 0.463
+    - targetMeshName: Basemesh
+      shapeName: Smile
+      weight: 0.18
+    - targetMeshName: Basemesh
+      shapeName: SmileClosed
+      weight: 0.333
+    transforms:
+    - transformName: bottomRow_bone
+      positionOffset: {x: 0, y: 0.012200002, z: 0.010299999}
+      rotationOffset: {x: 17.21941, y: 0, z: 0.00000028134008}
+      weight: 1
+    - transformName: Tongue_base
+      positionOffset: {x: -0.00000020241714, y: -0.0000003145542, z: -0.0000053774565}
+      rotationOffset: {x: -1.0292053, y: 0.000009286424, z: -0.000030517578}
+      weight: 1
+  - poseName: I_CLOSE
+    shapes:
+    - targetMeshName: Basemesh
+      shapeName: Smile
+      weight: 0.4
+    transforms:
+    - transformName: bottomRow_bone
+      positionOffset: {x: 0, y: 0.008495399, z: 0.003190048}
+      rotationOffset: {x: 7.5280747, y: 0.000008022606, z: 0.000002339325}
+      weight: 1
+  - poseName: O_ROUND
+    shapes:
+    - targetMeshName: Basemesh
+      shapeName: LipsPucker
+      weight: 0.313
+    - targetMeshName: Basemesh
+      shapeName: MouthOpen
+      weight: 0.22799999
+    - targetMeshName: Basemesh
+      shapeName: O_shape
+      weight: 0.374
+    transforms:
+    - transformName: bottomRow_bone
+      positionOffset: {x: 0, y: 0.012699999, z: 0.0066}
+      rotationOffset: {x: 15.978878, y: 6.6167592e-15, z: 0.0000002170561}
+      weight: 1
+    - transformName: Tongue_base
+      positionOffset: {x: -0.00000051572135, y: 0.00000046449713, z: -0.0000029858202}
+      rotationOffset: {x: 6.486874, y: 0.0000066783846, z: 0}
+      weight: 1
+  - poseName: U_ROUND
+    shapes:
+    - targetMeshName: Basemesh
+      shapeName: LipsFunnel
+      weight: 0.204
+    - targetMeshName: Basemesh
+      shapeName: O_shape
+      weight: 0.276
+    - targetMeshName: Basemesh
+      shapeName: LipsPucker
+      weight: 0.39
+    transforms:
+    - transformName: bottomRow_bone
+      positionOffset: {x: 0, y: 0.012795398, z: 0.0054900423}
+      rotationOffset: {x: 12.344354, y: 0, z: 0}
+      weight: 1
+    - transformName: Tongue_base
+      positionOffset: {x: -0.00000024104307, y: -0.00000006798655, z: -0.0000011771917}
+      rotationOffset: {x: 8.414521, y: 0, z: 0}
+      weight: 1
+  - poseName: U_UNROUNDED
+    shapes:
+    - targetMeshName: Basemesh
+      shapeName: LipsFunnel
+      weight: 0.17899999
+    - targetMeshName: Basemesh
+      shapeName: O_shape
+      weight: 0.213
+    transforms:
+    - transformName: bottomRow_bone
+      positionOffset: {x: 0, y: 0.012795398, z: 0.0054900423}
+      rotationOffset: {x: 12.344349, y: 0, z: 0}
+      weight: 1
+    - transformName: Tongue_base
+      positionOffset: {x: -0.00000024104307, y: -0.00000006798655, z: -0.0000011771917}
+      rotationOffset: {x: 8.414521, y: 0, z: 0}
+      weight: 1
+  - poseName: FV
+    shapes:
+    - targetMeshName: Basemesh
+      shapeName: ffvv
+      weight: 0.7
+    transforms:
+    - transformName: bottomRow_bone
+      positionOffset: {x: 0, y: 0.00090000033, z: -0.0013000108}
+      rotationOffset: {x: 0.87664753, y: 0, z: 0.0000011753505}
+      weight: 1
+    - transformName: Tongue_base
+      positionOffset: {x: -0.0000006123796, y: -0.00000013341196, z: -0.0000019520521}
+      rotationOffset: {x: -2.597168, y: 0.0000030203091, z: 5.0941205e-14}
+      weight: 1
+  - poseName: TH
+    shapes:
+    - targetMeshName: Basemesh
+      shapeName: MouthOpenSlightly
+      weight: 0.941
+    transforms:
+    - transformName: bottomRow_bone
+      positionOffset: {x: 0, y: 0.014395397, z: 0.006790042}
+      rotationOffset: {x: 15.244968, y: 0, z: 0}
+      weight: 1
+    - transformName: Tongue_middle
+      positionOffset: {x: 0, y: 0.008031595, z: 0.00059999956}
+      rotationOffset: {x: -36.899994, y: -0.04269409, z: 0.07085453}
+      weight: 1
+    - transformName: Tongue_end
+      positionOffset: {x: -3.1052832e-13, y: 0.0024428098, z: -0.0034999999}
+      rotationOffset: {x: -74.42212, y: -0.11395264, z: 0.11223438}
+      weight: 1
+    - transformName: tongue
+      positionOffset: {x: 0, y: 0.13000011, z: 0.7999997}
+      rotationOffset: {x: -13.706268, y: 0.000002171265, z: 0.0000021712647}
+      weight: 1
+  - poseName: TDN
+    shapes:
+    - targetMeshName: Basemesh
+      shapeName: MouthOpenSlightly
+      weight: 0.573
+    transforms:
+    - transformName: bottomRow_bone
+      positionOffset: {x: 0, y: 0.0113953985, z: 0.0052900463}
+      rotationOffset: {x: 12.877086, y: 0.0000027030128, z: 1.305043e-13}
+      weight: 1
+    - transformName: Tongue_base
+      positionOffset: {x: -0.0000024354215, y: -0.00000090757385, z: -0.000010350719}
+      rotationOffset: {x: -5.7901917, y: 0.000016618142, z: 0}
+      weight: 1
+    - transformName: Tongue_middle
+      positionOffset: {x: -0.000000025485853, y: 0.0001314804, z: -0.0041999957}
+      rotationOffset: {x: -11.497986, y: -0.022491455, z: 0.029758064}
+      weight: 1
+    - transformName: Tongue_end
+      positionOffset: {x: -0.0000000022822326, y: 0.0011427989, z: -0.0034000052}
+      rotationOffset: {x: 13.735594, y: 0.0041314694, z: -0.0035705566}
+      weight: 1
+  - poseName: KG
+    shapes:
+    - targetMeshName: Basemesh
+      shapeName: SmileClosed
+      weight: 0.124
+    - targetMeshName: Basemesh
+      shapeName: MouthOpenSlightly
+      weight: 0.497
+    transforms:
+    - transformName: Bottom Row
+      positionOffset: {x: 0.0000016391277, y: 0.008174896, z: 0.3793416}
+      rotationOffset: {x: 10.829398, y: 0.000007628692, z: 0}
+      weight: 1
+  - poseName: SZ
+    shapes:
+    - targetMeshName: Basemesh
+      shapeName: Smile
+      weight: 0.4
+    transforms:
+    - transformName: bottomRow_bone
+      positionOffset: {x: 0, y: 0.008495399, z: 0.003190048}
+      rotationOffset: {x: 7.5280747, y: 0.000008022606, z: 0.0000023393247}
+      weight: 1
+  - poseName: SH_CH
+    shapes:
+    - targetMeshName: Basemesh
+      shapeName: MouthOpenSlightly
+      weight: 0.393
+    - targetMeshName: Basemesh
+      shapeName: Smile
+      weight: 0.16700001
+    transforms:
+    - transformName: bottomRow_bone
+      positionOffset: {x: 0, y: 0.003899999, z: 0.00079999864}
+      rotationOffset: {x: 2.5725455, y: 0.0000024735332, z: 0.000007274669}
+      weight: 1
+    - transformName: Tongue_base
+      positionOffset: {x: -0.00000006997493, y: 0.00000034854747, z: -0.0000016298145}
+      rotationOffset: {x: -12.851685, y: 0.000012368017, z: 0}
+      weight: 1
+  - poseName: L_R
+    shapes:
+    - targetMeshName: Basemesh
+      shapeName: MouthOpenSlightly
+      weight: 0.573
+    transforms:
+    - transformName: bottomRow_bone
+      positionOffset: {x: 0, y: 0.011395402, z: 0.0052900463}
+      rotationOffset: {x: 12.877086, y: 0.0000027030121, z: 1.04403445e-13}
+      weight: 1
+    - transformName: Tongue_base
+      positionOffset: {x: -0.000002495234, y: -0.00000069406815, z: -0.00001084432}
+      rotationOffset: {x: -2.0082397, y: 0.000011953277, z: 0}
+      weight: 1
+    - transformName: Tongue_middle
+      positionOffset: {x: 0.00000200848, y: -0.0014025932, z: 0.00040603298}
+      rotationOffset: {x: -54.422302, y: -0.14102173, z: 0.1701293}
+      weight: 1
+  - poseName: W
+    shapes:
+    - targetMeshName: Basemesh
+      shapeName: O_shape
+      weight: 1
+    transforms:
+    - transformName: bottomRow_bone
+      positionOffset: {x: 0, y: 0.012795396, z: 0.0054900423}
+      rotationOffset: {x: 12.344354, y: 9.552419e-14, z: 0}
+      weight: 1
+    - transformName: Tongue_base
+      positionOffset: {x: -0.00000025938152, y: -0.0000002894085, z: -0.0000013913959}
+      rotationOffset: {x: -10.170868, y: 0.000012554773, z: 0}
+      weight: 1
+  - poseName: Y
+    shapes:
+    - targetMeshName: Basemesh
+      shapeName: Smile
+      weight: 0.4
+    transforms:
+    - transformName: bottomRow_bone
+      positionOffset: {x: 0, y: 0.0084954, z: 0.003190048}
+      rotationOffset: {x: 7.5280747, y: 0.000008022606, z: 0.0000023393247}
+      weight: 1
+  - poseName: NASAL
+    shapes:
+    - targetMeshName: Basemesh
+      shapeName: MouthOpenSlightly
+      weight: 0.262
+    transforms:
+    - transformName: bottomRow_bone
+      positionOffset: {x: 0, y: 0.006795399, z: 0.0027900413}
+      rotationOffset: {x: 7.0621486, y: 0.000003004349, z: 5.640569e-13}
+      weight: 1
+    - transformName: Tongue_base
+      positionOffset: {x: -0.00000023089933, y: -0.00000016205013, z: -0.0000012759119}
+      rotationOffset: {x: -28.066376, y: 0.000019229466, z: 0}
+      weight: 1
+  visemeAssignments:
+  - active: 1
+    visemeId: 7
+    poseName: MBP
+  - active: 1
+    visemeId: 6
+    poseName: U_UNROUNDED
+  - active: 1
+    visemeId: 17
+    poseName: NASAL
+  - active: 1
+    visemeId: 0
+    poseName: SIL
+  - active: 1
+    visemeId: 1
+    poseName: A_OPEN
+  - active: 1
+    visemeId: 2
+    poseName: E_WIDE
+  - active: 1
+    visemeId: 3
+    poseName: I_CLOSE
+  - active: 1
+    visemeId: 4
+    poseName: O_ROUND
+  - active: 1
+    visemeId: 5
+    poseName: U_ROUND
+  - active: 1
+    visemeId: 8
+    poseName: FV
+  - active: 1
+    visemeId: 9
+    poseName: TH
+  - active: 1
+    visemeId: 10
+    poseName: TDN
+  - active: 1
+    visemeId: 11
+    poseName: KG
+  - active: 1
+    visemeId: 12
+    poseName: SZ
+  - active: 1
+    visemeId: 13
+    poseName: SH_CH
+  - active: 1
+    visemeId: 14
+    poseName: L_R
+  - active: 1
+    visemeId: 15
+    poseName: W
+  - active: 1
+    visemeId: 16
+    poseName: Y
+  usePhoneOverrides: 0
+  phoneOverrides: []
+  assignments:
+  - active: 1
+    arpabet: SIL
+    poseName: rest
+  - active: 1
+    arpabet: AE
+    poseName: A
+  - active: 1
+    arpabet: AH
+    poseName: A
+  - active: 1
+    arpabet: AO
+    poseName: O
+  - active: 1
+    arpabet: AW
+    poseName: O
+  - active: 1
+    arpabet: OW
+    poseName: O
+  - active: 1
+    arpabet: OY
+    poseName: O
+  - active: 1
+    arpabet: UH
+    poseName: O
+  - active: 1
+    arpabet: UW
+    poseName: O
+  - active: 1
+    arpabet: P
+    poseName: MBP
+  - active: 1
+    arpabet: B
+    poseName: MBP
+  - active: 1
+    arpabet: F
+    poseName: fv
+  - active: 1
+    arpabet: V
+    poseName: fv
+  - active: 1
+    arpabet: DH
+    poseName: consones
+  - active: 1
+    arpabet: SH
+    poseName: consones
+  - active: 1
+    arpabet: M
+    poseName: MBP
+  - active: 0
+    arpabet: N
+    poseName: consones
+  - active: 1
+    arpabet: W
+    poseName: O
+  - active: 0
+    arpabet: NG
+    poseName: consones
+  - active: 0
+    arpabet: R
+    poseName: consones
+  - active: 0
+    arpabet: JH
+    poseName: consones
+  - active: 1
+    arpabet: CH
+    poseName: consones
+  - active: 1
+    arpabet: AA
+    poseName: O
+  - active: 1
+    arpabet: TH
+    poseName: Th
+  - active: 1
+    arpabet: L
+    poseName: Th
+  - active: 1
+    arpabet: S
+    poseName: i s j
+  - active: 1
+    arpabet: Z
+    poseName: i s j
+  - active: 1
+    arpabet: ZH
+    poseName: i s j
+  - active: 1
+    arpabet: IY
+    poseName: i s j
+  - active: 1
+    arpabet: EH
+    poseName: E AI
+  - active: 1
+    arpabet: AY
+    poseName: E AI
+  - active: 1
+    arpabet: ER
+    poseName: E AI
+  - active: 1
+    arpabet: EY
+    poseName: i s j
+  - active: 1
+    arpabet: IH
+    poseName: i s j
+  - active: 1
+    arpabet: G
+    poseName: d_t
+  - active: 1
+    arpabet: K
+    poseName: d_t
+  - active: 1
+    arpabet: D
+    poseName: d_t
+  - active: 1
+    arpabet: Y
+    poseName: i s j
+  - active: 1
+    arpabet: T
+    poseName: d_t
+  - active: 1
+    arpabet: HH
+    poseName: H

@@ -1,0 +1,21 @@
+{
+	"name": "com.hadrienecly.polysync",
+	"displayName":"PolySync",
+	"version": "0.1.0",
+	"unity": "6000.3",
+	"unityRelease": "15f1",
+	"description": "PolySync is a Unity package for generating multilingual lip-sync animation from text, speech, or pre-recorded TTS data.\n\n▪ Converts spoken text into phoneme and viseme timing data\n▪ Supports live TTS and replay workflows\n▪ Maps universal visemes to custom avatar blendshapes and transforms\n▪ Includes editor tools for rig setup, voice data, dictionary baking, and debugging",
+	"dependencies": {
+		"com.unity.test-framework": "1.6.0",
+		"com.unity.textmeshpro": "3.0.6",
+		"com.unity.nuget.newtonsoft-json": "3.2.2"
+	},
+	"author": {
+		"name": "Hadrien Clement",
+		"url": "https://github.com/HadrienEcly",
+		"email": "hadri1clement@gmail.com"
+	},
+	"changelogUrl": "https://github.com/HadrienEcly/PolySync/blob/main/CHANGELOG.md",
+	"documentationUrl": "https://github.com/HadrienEcly/PolySync",
+	"licensesUrl": "https://github.com/HadrienEcly/PolySync/blob/main/LICENSE"
+}
