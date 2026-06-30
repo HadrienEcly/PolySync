@@ -254,10 +254,10 @@ The package is designed to be modular, so individual systems can be replaced or 
 
 ## License
 
-License information should be added here.
+This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
 
 ---
 
 ## Author
 
-Created by Hadrien Clément.
+Created by Hadrien Clement.
