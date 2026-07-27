@@ -1,6 +1,6 @@
 {
 	"name": "com.hadrienecly.polysync",
-	"displayName":"PolySync",
+	"displayName": "PolySync",
 	"version": "0.1.0",
 	"unity": "6000.3",
 	"unityRelease": "15f1",
@@ -15,6 +15,23 @@
 		"url": "https://github.com/HadrienEcly",
 		"email": "hadri1clement@gmail.com"
 	},
+	"samples": [
+		{
+			"displayName": "FaceForm Wrap",
+			"description": "Example VisemeProfile for FaceForm Wrap 'Blendshape' topology.",
+			"path": "Samples~/FaceFormWrap"
+		},
+		{
+			"displayName": "Lady Sample",
+			"description": "Complete sample with 3D mesh and VisemeProfile. Very quick blendshape sculpt. It is a proof of concept.",
+			"path": "Samples~/Lady_Sample"
+		},
+		{
+			"displayName": "Basic mouth rig",
+			"description": "Very basic interior of mouth rig (Teeth, tongue, gum). Enough for a lot of project.",
+			"path": "Samples~/MouthRig"
+		}
+	],
 	"changelogUrl": "https://github.com/HadrienEcly/PolySync/blob/main/CHANGELOG.md",
 	"documentationUrl": "https://github.com/HadrienEcly/PolySync",
 	"licensesUrl": "https://github.com/HadrienEcly/PolySync/blob/main/LICENSE"
