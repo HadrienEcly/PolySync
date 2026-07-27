@@ -17,12 +17,7 @@
 	},
 	"samples": [
 		{
-			"displayName": "FaceForm Wrap",
-			"description": "Example VisemeProfile for FaceForm Wrap 'Blendshape' topology.",
-			"path": "Samples~/FaceFormWrap"
-		},
-		{
-			"displayName": "Lady Sample",
+			"displayName": "Proof of concept Lady Sample",
 			"description": "Complete sample with 3D mesh and VisemeProfile. Very quick blendshape sculpt. It is a proof of concept.",
 			"path": "Samples~/Lady_Sample"
 		},
@@ -30,6 +25,16 @@
 			"displayName": "Basic mouth rig",
 			"description": "Very basic interior of mouth rig (Teeth, tongue, gum). Enough for a lot of project.",
 			"path": "Samples~/MouthRig"
+		},
+		{
+			"displayName": "Elevenlabs Free Voice",
+			"description": "A free voice in SO that can be used directly",
+			"path": "Samples~/Elevenlabs_voice"
+		},
+		{
+			"displayName": "FaceForm Wrap",
+			"description": "Example VisemeProfile for FaceForm Wrap 'Blendshape' topology. Will produce much better result than the POC Lady asset.",
+			"path": "Samples~/FaceFormWrap"
 		}
 	],
 	"changelogUrl": "https://github.com/HadrienEcly/PolySync/blob/main/CHANGELOG.md",
