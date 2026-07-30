@@ -12,6 +12,9 @@ public class PolySyncPipeline : MonoBehaviour
     private G2PFactory g2pFactory;
     private PhonemeVisualizer visualizer;
     private BlendShapeAnimator blendShapeAnimator;
+    private VisemeShuffling visemeShuffling;
+
+    private PolySyncTagParser parsed;
 
 
 public enum TTSMode
@@ -129,6 +132,11 @@ private float testIntensity = 1f;
         {
             PolySyncDebug.LogWarning("VisemeMapper, cloneRig, or VisemeProfile is not assigned. Please assign them in the inspector.");
         }
+        visemeShuffling = GetComponent<VisemeShuffling>();
+        if (visemeShuffling != null && visemeProfile != null)
+        {
+            visemeShuffling.Initialize(visemeProfile);
+        }
 }       
 
     public void EditorTestMessage(string message)
@@ -185,6 +193,13 @@ private float testIntensity = 1f;
 
 
         PluginProfiler.EndStep();
+
+        // Parsing the text to find tag and clean it. TAg are stored in PSTagParser
+        parsed = PolySyncTagParser.Parse(reply.spoken_text);
+        reply.spoken_text = parsed.CleanText;
+        Debug.Log("Spoken text = " + reply.spoken_text);
+
+
         PluginProfiler.SetCharacterCount(reply.spoken_text.Length);
         if (ttsMode == TTSMode.Live){
             conversationLogger.LogConversation(
@@ -222,6 +237,10 @@ private async Task PlayLipSync(CloneReply reply)
     {
         g2pFactory.SetLanguage(currentLanguage);
     }
+
+
+    // Preserve tagged words from original input before TTS synthesis
+    var originalTaggedWords = parsed != null ? new List<PolySyncTagParser.TaggedWord>(parsed.TaggedWords) : new List<PolySyncTagParser.TaggedWord>();
 
     // --- NO TTS MODE ---
     if (ttsMode == TTSMode.None)
@@ -289,6 +308,47 @@ private async Task PlayLipSync(CloneReply reply)
     PluginProfiler.BeginStep("3. SyncMerger Align");
     List<Phoneme> alignedPhonemes = SyncMerger.Align(rawAudioQueue, ttsResult,currentLanguage);
     PluginProfiler.EndStep();
+
+   // === APPLY VISME SHUFFLING ===
+    if (visemeShuffling != null && originalTaggedWords.Count > 0)
+    {
+        visemeShuffling.Initialize(visemeProfile);
+
+        // Build timestamp data from ttsResult.timestamps directly.
+        TtsTimestampsJson jsonTimestamps = null;
+
+        if (ttsResult.timestamps != null && ttsResult.timestamps.Count > 0)
+        {
+            jsonTimestamps = new TtsTimestampsJson
+            {
+                characters                    = new List<string>(),
+                character_start_times_seconds = new List<float>(),
+                character_end_times_seconds   = new List<float>()
+            };
+
+            foreach (var ts in ttsResult.timestamps)
+            {
+                jsonTimestamps.characters.Add(ts.Character.ToString());
+                jsonTimestamps.character_start_times_seconds.Add(ts.StartTime);
+                jsonTimestamps.character_end_times_seconds.Add(ts.EndTime);
+            }
+        }
+        else if (!string.IsNullOrEmpty(ttsResult.alignmentJson))
+        {
+            // Fallback if timestamps list is not populated but raw JSON is available.
+            try
+            {
+                jsonTimestamps = JsonConvert.DeserializeObject<TtsTimestampsJson>(ttsResult.alignmentJson);
+            }
+            catch (System.Exception ex)
+            {
+                PolySyncDebug.LogWarning($"[PolySync] Failed to parse alignment JSON for shuffling: {ex.Message}");
+            }
+        }
+
+        var shuffleWindows = visemeShuffling.CalculateWordWindows(originalTaggedWords, alignedPhonemes, jsonTimestamps);
+        visemeShuffling.PlayShuffledWindows(shuffleWindows, audioSource);
+    }
 
     if (audioSource != null && ttsResult.clip != null)
     {
@@ -378,7 +438,7 @@ private void ResolveTTSProviderReferences()
 }
 
 [System.Serializable]
-public class ElevenLabsTimestampsJson
+public class TtsTimestampsJson
 {
     public List<string> characters;
     public List<float> character_start_times_seconds;

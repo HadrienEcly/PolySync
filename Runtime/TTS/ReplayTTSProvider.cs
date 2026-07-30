@@ -44,7 +44,7 @@ public class ReplayTTSProvider : AbstractTTSProvider
             {
                 string jsonPath = files[0];
                 string jsonContent = File.ReadAllText(jsonPath);
-                var parsedData = JsonUtility.FromJson<ElevenLabsTimestampsJson>(jsonContent);
+                var parsedData = JsonUtility.FromJson<TtsTimestampsJson>(jsonContent);
 
                 if (parsedData != null && parsedData.characters != null)
                 {

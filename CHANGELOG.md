@@ -3,6 +3,29 @@ All notable changes to this package will be documented in this file.
 
 The format is based on [Keep a Changelog](http://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.html).
+## [0.1.1] - 2026-07-30
+
+### Added
+
+VisemeShuffling component for runtime remapping of universal visemes during specific time windows.
+Inline tag syntax for marking words to shuffle directly in input text using `<r word />` and `<r strength=0.5 word />`.
+PolySyncTagParser for stripping inline tags from input text before TTS and G2P processing, while preserving tagged word metadata.
+Can be used for futur tags.
+Four shuffle modes: All, VowelsOnly, ConsonantsOnly, and Test.
+Deterministic randomization using a fixed integer seed to guarantee reproducible remapping across participants.
+Vowel-to-vowel and consonant-to-consonant category enforcement — cross-category remapping is never applied.
+U_UNROUNDED automatic mirroring of U_ROUND shuffle result.
+SIL exclusion from shuffle pool and targets.
+Test mode forcing all eligible visemes to O_ROUND for setup verification.
+Time window calculation from ElevenLabs character timestamps in both Live and Replay TTS modes.
+Fallback window calculation from aligned phoneme durations when timestamp data is unavailable.
+LastShuffleLog debug field displaying applied SOURCE→TARGET remappings in the Inspector.
+
+### Fixed
+
+Viseme Shuffling window timing in Replay mode now uses wall-clock time relative to audio start instead of AudioSource.time, which was unreliable on short clips.
+Timestamp data for shuffling now read directly from TTSResult.timestamps in both Live and Replay modes, removing dependency on alignmentJson being populated.
+Renamed "ElevenlabsTimestampsJsons" to "TtsTimestampsJsons" as it correspond more on what it is, and avoid confusion on 'only' elevenlabs json being accepted, which is not how it works.
 
 ## [0.1.0] - 2026-06-19
 
