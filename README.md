@@ -10,7 +10,7 @@ It is designed for Unity developers who need to add lip-sync to a 3D character w
 
 The full documentation is available here:
 
-[Full PolySync Documentation](DOCUMENTATION_LINK_HERE)
+[Full PolySync Documentation](https://docs.google.com/document/d/1da94n3Bjg78eWEaXsBBqpzUdOAZkHtPyj1pypp6Cj10/edit?usp=sharing)
 
 The documentation contains:
 
